@@ -35,6 +35,8 @@ Dev profile already compiles regex/aho-corasick/memchr/tl at opt-level=3 —
   an AI endpoint is down.
 - Tests required for behavior changes: parsers get malformed-input tests,
   report formats get round-trip tests.
+- No agent trailers in commit messages (`Generated with …`,
+  `Co-Authored-By: …`) — keep the GitHub contributors list clean.
 
 ## Agent harness
 
